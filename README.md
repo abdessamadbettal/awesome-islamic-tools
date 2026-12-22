@@ -15,20 +15,25 @@ Every entry is free for its core use, works without an account, and says where i
 
 ## Contents
 
-- [For everyone](#for-everyone)
-  - [Quran](#-quran)
-  - [Hadith](#-hadith)
-  - [Prayer Times, Qibla & Mosques](#-prayer-times-qibla--mosques)
-  - [Duas & Dhikr](#-duas--dhikr)
-  - [Zakat](#-zakat)
-  - [Learning & Libraries](#-learning--libraries)
-- [For developers](#for-developers)
-  - [APIs](#-apis)
-  - [Libraries](#-libraries)
-  - [Datasets](#-datasets)
-  - [Fonts](#-fonts)
-- [Related lists](#-related-lists)
-- [Contributing](#-contributing)
+- [Awesome Islamic Tools ](#awesome-islamic-tools-)
+  - [Contents](#contents)
+  - [For everyone](#for-everyone)
+    - [📖 Quran](#-quran)
+    - [📜 Hadith](#-hadith)
+    - [🕌 Prayer Times, Qibla \& Mosques](#-prayer-times-qibla--mosques)
+    - [🤲 Duas \& Dhikr](#-duas--dhikr)
+    - [💰 Zakat](#-zakat)
+    - [🎓 Learning \& Libraries](#-learning--libraries)
+    - [🖋️ Arabic Writing \& Calligraphy](#️-arabic-writing--calligraphy)
+  - [For developers](#for-developers)
+    - [🔌 APIs](#-apis)
+    - [📚 Libraries](#-libraries)
+    - [💾 Datasets](#-datasets)
+    - [🔤 Fonts](#-fonts)
+  - [🔗 Related lists](#-related-lists)
+  - [🤝 Contributing](#-contributing)
+  - [A note on accuracy](#a-note-on-accuracy)
+  - [📜 License](#-license)
 
 ## For everyone
 
@@ -78,6 +83,14 @@ Every entry is free for its core use, works without an account, and says where i
 
 - [Madinah Arabic](https://www.madinaharabic.com/) - Free Arabic course built on the Madinah books, from the alphabet to grammar.
 - [Shamela](https://shamela.ws/) - Free digital library of classical Islamic and Arabic books, searchable online (Arabic).
+
+### 🖋️ Arabic Writing & Calligraphy
+
+*Write in Arabic and create Islamic calligraphy for cards, posters, and logos.*
+
+- [Arabify.io](https://arabify.io/) - Arabic calligraphy and logo maker with 13 script styles (Kufic, Naskh, Diwani, Nastaliq), full harakat, and PNG or video export.
+- [Arabizi.io](https://arabizi.io/) - Virtual Arabic keyboard that converts Latin-script Arabizi into Arabic as you type, with automatic tashkeel.
+- [Khatly.com](https://khatly.com/) - Arabic calligraphy generator with 28 traditional and modern typefaces, full diacritics, and vector export.
 
 ## For developers
 
@@ -150,7 +163,6 @@ Found a dead link, a tool that went paid, or a wrong attribution? [Open an issue
 
 These tools help with worship and study. They don't replace scholars or your local mosque. If an app's prayer times differ from your mosque's timetable, follow your mosque. Hadith grades belong to the scholars who gave them, and translations of the Quran convey its meanings: they are not the Quran.
 
-*Disclosure: Falah.io is built by the maintainer of this list.*
 
 ## 📜 License
 
