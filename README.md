@@ -41,6 +41,7 @@ Every entry is free for its core use, works without an account, and says where i
 
 *Read, listen to, and study the Quran.*
 
+- [Qari Finder](https://qari.open-waqf.org/) - Names the reciter of a Quran recitation from about 10 seconds of sound, offline, from a list of 150 reciters.
 - [Quran for Android](https://github.com/quran/quran_android) - Open-source, ad-free Quran reader for Android with mushaf pages and audio.
 - [Quran Word by Word](https://quranwbw.com/) - Word-by-word translation and transliteration for every verse.
 - [Quran.com](https://quran.com/) - Read the Quran with dozens of translations, tafsir, and recitations, no account needed.
