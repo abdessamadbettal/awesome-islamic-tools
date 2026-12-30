@@ -71,6 +71,7 @@ Every entry is free for its core use, works without an account, and says where i
 
 *Remembrance and supplications from the Quran and Sunnah.*
 
+- [AzkarBook](https://azkarbook.com) - Morning, evening and daily adhkar with counters, plus duas and the full Quran, in Arabic and English.
 - [Hisn al-Muslim](https://www.hisnmuslim.com/) - The duas of *Fortress of the Muslim* by occasion, in many languages, with audio.
 
 ### 💰 Zakat
