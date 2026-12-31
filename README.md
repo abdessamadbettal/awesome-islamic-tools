@@ -77,6 +77,7 @@ Every entry is free for its core use, works without an account, and says where i
 
 *Calculate what you owe and learn the rulings.*
 
+- [CalcDeen](https://calcdeen.com/zakat-calculator/) - Free, no-account Zakat calculator with live gold/silver nisab in multiple currencies, plus fitrana, fidya and kaffarah calculators, a Hijri converter, a Ramadan countdown widget and 1,000 Muslim baby names; calculation sources are cited on each page and the formulas have not yet been reviewed by a scholar.
 - [NZF Zakat Calculator](https://nzf.org.uk/zakat-calculator/) - Step-by-step Zakat calculator from the National Zakat Foundation, with guidance on each asset type.
 
 ### 🎓 Learning & Libraries
