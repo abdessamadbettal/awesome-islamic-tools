@@ -65,6 +65,7 @@ Every entry is free for its core use, works without an account, and says where i
 - [Mawaqit](https://mawaqit.net/) - Prayer timetables published by mosques themselves, plus a free display system for mosque screens.
 - [PrayTimes.org](http://praytimes.org/) - Explains how prayer times are calculated and compares the methods used around the world.
 - [Qibla Finder](https://qiblafinder.withgoogle.com/) - Shows the Qibla direction on a map in your phone's browser.
+- [qibla.uk](https://qibla.uk/) - Qibla compass for the UK that corrects magnetic north to true north, works offline, no account needed.
 - [SalahOrbit](https://salahorbit.com/prayer-times/) - Free prayer times with named calculation methods, plus Qibla, Quran, duas, Hijri calendar and tasbih, no account needed.
 
 ### 🤲 Duas & Dhikr
