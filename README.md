@@ -48,6 +48,7 @@ Every entry is free for its core use, works without an account, and says where i
 - [QuranEnc](https://quranenc.com/) - Encyclopedia of translations of the meanings of the Quran in many languages.
 - [Quranic Arabic Corpus](https://corpus.quran.com/) - Grammar, syntax, and morphology of every word in the Quran, with word-by-word translation.
 - [QuranicAudio](https://quranicaudio.com/) - Complete Quran recitations from a large collection of reciters, free to stream and download.
+- [Sakina Quran](https://sakinaquran.net/) - Arabic/English Quran PWA with live radio, 220+ Hafs reciters, Madina mushaf, adhkar and prayer times, no account needed.
 
 ### 📜 Hadith
 
